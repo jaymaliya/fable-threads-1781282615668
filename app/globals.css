@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #141414;
+  --surface: #1F1F1F;
+  --ink: #F0EDE6;
+  --muted: #8A8680;
+  --line: #2E2C29;
+  --primary: #4A5E3A;
+  --primary-ink: #F0EDE6;
+  --primary-soft: rgba(74, 94, 58, 0.12);
+  --accent: #8FA86A;
+  --accent-soft: rgba(143, 168, 106, 0.14);
+  /* RGB triplets — required for Tailwind opacity modifiers (bg-primary/50 etc.) */
+  --bg-rgb: 20 20 20;
+  --surface-rgb: 31 31 31;
+  --ink-rgb: 240 237 230;
+  --muted-rgb: 138 134 128;
+  --line-rgb: 46 44 41;
+  --primary-rgb: 74 94 58;
+  --primary-ink-rgb: 240 237 230;
+  --accent-rgb: 143 168 106;
+  /* Elevation + motion personality (rich tokens — shadows/easing ARE design system) */
+  --shadow-brand: none;
+  --shadow-brand-lg: none;
+  --ease-brand: cubic-bezier(0.32, 0.72, 0, 1);
+  --radius: 0px;
+  --space: 8px;
+  --motion: 350ms;
+}
+
+/* Screenshot mode (?screenshot=1): the visual-loop capturer can't scroll hosted full-page
+   shots, so scroll-reveal content would read as missing. !important beats framer's inline styles. */
+html[data-screenshot] *, html[data-screenshot] *::before, html[data-screenshot] *::after {
+  opacity: 1 !important; transform: none !important; animation: none !important; transition: none !important;
+}
+
+/* Functional floor only — never visual design (no forced columns, no !important grids) */
+*, *::before, *::after { box-sizing: border-box; min-width: 0; }
+html, body { overflow-x: clip; }
+img, video, svg { max-width: 100%; height: auto; }
+body { line-height: 1.5; }
+::selection { background: var(--primary); color: var(--primary-ink); }

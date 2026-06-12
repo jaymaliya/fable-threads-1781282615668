@@ -1,0 +1,225 @@
+{
+  "whatISee": "Four oversized graphic tees photographed in natural or street light: a cream tee with hand-drawn mountain scene and the word DAYDREAMER, a white tee with botanical engraving and arched lettering, a washed-black tee with a cinematic city-at-night full-bleed photo print, and a navy chest-text tee worn on an urban street. The logo is a bold circular badge — thick condensed sans, a hanger icon, EST. 2024 — black on white, very structured. The buyer is a 17–25-year-old Indian urban kid who treats their wardrobe as a mood board.",
+  "brandName": "threads",
+  "directionName": "Ink on Cotton",
+  "direction": "The site reads like a zine that also sells things — stark, editorial, with sharp cuts between a near-black ground and raw off-white blocks that mirror the actual tee colorways. The hero is a full-bleed photo band of the black Midnight Drive tee, type punched over it in a condensed uppercase that feels like a band poster or a magazine coverline, not a fashion ad. Sections alternate between tight dark zones and bare-light zones, echoing the dark/light split in the product catalog itself. No rounded corners — everything is 0px, crisp, like screen-printed registration marks. The one color crack in the system is a single warm olive pulled from the Daydreamer and Grow Through prints — it appears only on hover states, active tags, and price callouts, never in backgrounds. Motion is editorial: elements snap into place on scroll rather than drifting. The cart is a bottom sheet that slides up from the foot of the screen, labeled 'Your Bag' in small-caps — referencing the brand's own badge language. Every interactive element carries a thin 1px underline that extends left-to-right on hover, like a ruled notebook line — the signature micro-detail. Typography contrast is achieved through weight jumps and tight letterspacing in the display family, not italics, since the display is a single-style condensed face.",
+  "palette": {
+    "bg": "#141414",
+    "surface": "#1F1F1F",
+    "ink": "#F0EDE6",
+    "muted": "#8A8680",
+    "line": "#2E2C29",
+    "primary": "#4A5E3A",
+    "primaryInk": "#F0EDE6",
+    "accent": "#8FA86A"
+  },
+  "darkOrLight": "dark",
+  "fonts": {
+    "display": "Bebas Neue",
+    "displayWeights": [
+      400
+    ],
+    "body": "DM Sans",
+    "bodyWeights": [
+      400,
+      500
+    ]
+  },
+  "typeScale": {
+    "heroClampMin": 64,
+    "heroClampMax": 140,
+    "h2": 38,
+    "body": 16,
+    "small": 12
+  },
+  "spacingBase": 8,
+  "radius": "0px",
+  "motion": "editorial",
+  "shadowPersonality": "none",
+  "gradient": null,
+  "inspirations": [
+    {
+      "name": "Awake NY",
+      "steal": "Dense uppercase type laid directly over full-bleed product photography with no padding buffer — type and image share the same plane"
+    },
+    {
+      "name": "Brain Dead",
+      "steal": "Abrupt tonal breaks between sections — a near-black block slammed next to a raw-light block with no gradient transition, letting the contrast do the editorial work"
+    },
+    {
+      "name": "Carne Bollente (editorial grid)",
+      "steal": "Products presented in a strict 2-column alternating rhythm where the image and text swap sides every row, creating a recto/verso magazine feel"
+    }
+  ],
+  "microbrand": "A single 1px horizontal rule that extends across the full width of any interactive element on hover — buttons, nav links, product names — like a pen underline drawn in real time. It is always in accent #8FA86A.",
+  "layout": {
+    "navStyle": "The wordmark THREADS sits centered at the top in Bebas Neue, large enough to read as a structural element rather than a utility label. Navigation links (Shop, About, Contact) sit in a single row flush-left at the same vertical level, in small-caps DM Sans 12px, letterspaced 0.12em. The bag affordance is a bracketed text counter — [BAG 0] — flush-right, same typographic weight as the nav links, no icon. The announcement bar is NOT a top strip; instead it runs as a single horizontal ticker line inside the nav row, between the left links and the right bag label, scrolling slowly left — it sits within the nav's own 56px height and never adds a separate band above.",
+    "heroArchetype": "Full-bleed type-over-photo: the Midnight Drive black tee photograph fills 100vw × 92vh with no white border. The word THREADS is set at heroClampMax in Bebas Neue, white, positioned top-left with 32px inset, overlapping the tee at full scale. Below it, in DM Sans 500 at 13px letterspaced small-caps, the tagline 'WEAR WHAT DEFINES YOU' sits two baseline-units down. A single CTA — SHOP NOW — sits at the bottom-left corner of the hero as plain underlined text, no button box, consistent with the ruled-line micro-detail.",
+    "homeSections": [
+      {
+        "name": "Product Catalog",
+        "composition": "2-column grid on a raw off-white (#F0EDE6) surface block. Each product card: full-width image, product name in Bebas Neue 24px flush-left beneath, price in DM Sans 500 flush-left, no card border. On hover the 1px accent underline draws under the product name.",
+        "intent": "Puts all four tees in front of the visitor fast and without hierarchy friction — they scan, they click."
+      },
+      {
+        "name": "Drop Statement",
+        "composition": "Full-bleed dark surface (#141414). A single oversized typographic statement in Bebas Neue, clamped between 48px and 96px, centered, spanning 2 lines maximum. No image. One accent-colored word mid-sentence to break the monotony.",
+        "intent": "Creates a pause that makes the brand feel like it has a point of view, not just products."
+      },
+      {
+        "name": "Design Stories",
+        "composition": "Alternating 2-column rows: on light rows the tee photo is left, copy right; on dark rows the photo is right, copy left. Each row is 480px tall. Photo crops tight to the print graphic. Copy: print name in Bebas Neue h2, 2-sentence story in DM Sans body, a small price + add-to-bag link.",
+        "intent": "Sells the idea behind each print, not just the garment — converts browsers who need meaning before money."
+      },
+      {
+        "name": "Real Wear Strip",
+        "composition": "A horizontal scrolling band of the lifestyle/on-body photo (the navy Focus tee worn on street). Single photo, full viewport width, no crop masking. Below it: a tight caption in DM Sans small 12px — location, garment name, size worn.",
+        "intent": "Proof of fit and real-world texture — breaks the flat-lay monotony and shows the product on a body."
+      },
+      {
+        "name": "Social Trust",
+        "composition": "3-column row of review cards on surface #1F1F1F. Each card: reviewer name in DM Sans 500, city + detail in muted, 1–2 sentence review in body, star rating shown as five solid squares (SVG inline, not emoji). No photo avatars.",
+        "intent": "Converts skeptical first-time buyers who want peer validation before ₹500."
+      },
+      {
+        "name": "Final Strip",
+        "composition": "A full-bleed marquee bar in primary green #4A5E3A, repeating the tagline WEAR WHAT DEFINES YOU in Bebas Neue 32px primaryInk, separated by a small solid square bullet, scrolling left at medium speed. No email capture — the brand is too young and street-coded for a newsletter gate here.",
+        "intent": "Closes the page with energy and brand voice, not a form — leaves the visitor with the brand name running in their head."
+      }
+    ],
+    "footerStyle": "Two columns on a #141414 background: left column holds the wordmark THREADS in Bebas Neue 28px and the EST. 2024 lockup in DM Sans small-caps muted; right column holds a tight vertical list of links and a single line of legal text. A full-width 1px line rule in #2E2C29 separates the footer from the section above.",
+    "cartStyle": "A bottom sheet that slides up from the bottom of the viewport, covering roughly 50vh, with a dark surface #1F1F1F background. The sheet header reads YOUR BAG in Bebas Neue 28px flush-left — no close X icon, instead a downward-pointing chevron drawn as an inline SVG flush-right dismisses it. Items list with product name, size, and price in a clean row; a raw text button CHECKOUT sits at the bottom of the sheet, full width, background primary #4A5E3A, ink #F0EDE6, 0px radius."
+  },
+  "imagery": "All four product photos used full-bleed or near-full-bleed with no additional framing border. The cream and white flat-lays are cropped to fill their grid cells edge-to-edge, letting the tee's natural background (bedsheet, grey wall) act as the card background — no white padding box. The Midnight Drive black tee is used at maximum scale in the hero, cropped to emphasize the front graphic. The on-body navy tee photo is used uncropped and full-width in the Real Wear Strip. No duotone, no filters — the product colors must read true. Any visible product graphic text (DAYDREAMER, GROW THROUGH, etc.) is product copy and should remain legible — it is not a conflict with the brand name.",
+  "announcementBar": "100% Cotton fabric — Free shipping above ₹999 — Cash on delivery available — 7-day returns",
+  "stats": [
+    {
+      "value": "4",
+      "label": "Graphic drops this season"
+    },
+    {
+      "value": "240gsm",
+      "label": "Heavyweight cotton build"
+    },
+    {
+      "value": "Est. 2024",
+      "label": "Born in India"
+    }
+  ],
+  "productDetails": [
+    {
+      "label": "Fabric",
+      "value": "100% Combed Cotton, 240gsm"
+    },
+    {
+      "label": "Fit",
+      "value": "Oversized, drop shoulder"
+    },
+    {
+      "label": "Print Method",
+      "value": "Screen print / DTG"
+    },
+    {
+      "label": "Care",
+      "value": "Cold wash inside-out, no tumble dry"
+    }
+  ],
+  "sizeOptions": [
+    "XS",
+    "S",
+    "M",
+    "L",
+    "XL",
+    "XXL"
+  ],
+  "statusLines": [
+    "Locking the hero type at full bleed…",
+    "Pulling olive from the mountain print…",
+    "Setting the bottom-sheet cart geometry…",
+    "Ruling the underline micro-detail across buttons…",
+    "Sequencing dark and light section breaks…"
+  ],
+  "copy": {
+    "voice": "Direct, a little dry, never hype. The brand speaks like a person who knows exactly what they like and doesn't need to convince you with adjectives. Short sentences. The occasional fragment. It treats the buyer as someone with taste, not someone who needs to be persuaded.",
+    "vocabulary": [
+      "wear",
+      "graphic",
+      "drop",
+      "cotton",
+      "print",
+      "oversized",
+      "run",
+      "limited",
+      "cut",
+      "fit",
+      "season",
+      "piece"
+    ],
+    "banned": [
+      "premium quality",
+      "crafted with love",
+      "elevate your wardrobe",
+      "game-changer",
+      "must-have",
+      "curated collection",
+      "timeless style",
+      "made for the bold",
+      "unleash",
+      "passion"
+    ],
+    "headlineExamples": [
+      "Four prints. One question: which one are you?",
+      "The cotton does the talking.",
+      "Not a drop. A direction."
+    ],
+    "finalTagline": "we sell style",
+    "reviewerPersonas": [
+      {
+        "name": "Kabir Nair",
+        "detail": "Pune — bought two tees in the same order, wears them on rotation"
+      },
+      {
+        "name": "Simran Bajaj",
+        "detail": "Delhi — found the brand through a friend's Instagram story"
+      },
+      {
+        "name": "Devansh Shetty",
+        "detail": "Bengaluru — owns the Midnight Drive tee and gets asked about it weekly"
+      }
+    ]
+  },
+  "products": [
+    {
+      "id": "p1",
+      "name": "Daydreamer Tee",
+      "price": 500,
+      "description": "Hand-drawn mountain scene, a figure flat on the grass, clouds overhead. The back says everything you need to hear.",
+      "image": "/product-1.jpg",
+      "tag": "Bestseller"
+    },
+    {
+      "id": "p2",
+      "name": "Grow Through Tee",
+      "price": 200,
+      "description": "Botanical engraving arched over a single wildflower. Clean white base, forest green print, says what it means.",
+      "image": "/product-2.jpg",
+      "tag": null
+    },
+    {
+      "id": "p3",
+      "name": "Midnight Drive Tee",
+      "price": 300,
+      "description": "Full-chest cinematic print — wet asphalt, city glow, a car pulling away. Wear it like a film still.",
+      "image": "/product-3.jpg",
+      "tag": "New Drop"
+    },
+    {
+      "id": "p4",
+      "name": "Own Path Tee",
+      "price": 400,
+      "description": "Left chest block text, navy base, nothing extra. The kind of piece you reach for without thinking.",
+      "image": "/product-4.jpg",
+      "tag": null
+    }
+  ]
+}
